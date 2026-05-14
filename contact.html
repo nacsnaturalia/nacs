@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NACS NATURALIA | Natural Goodness, Everyday</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --brand-green: #004d2c;
+            --brand-orange: #f8981d;
+            --light-bg: #f9fbf9;
+            --text-dark: #2d2d2d;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--light-bg);
+            color: var(--text-dark);
+        }
+
+        h1, h2, h3, .navbar-brand {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Navigation */
+        .navbar {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .navbar-brand {
+            color: var(--brand-green) !important;
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+        .nav-link {
+            color: var(--brand-green) !important;
+            font-weight: 600;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 77, 44, 0.8), rgba(0, 77, 44, 0.8)), 
+                        url('https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&q=80&w=2000'); /* Tropical fruit background */
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 120px 0;
+            text-align: center;
+        }
+
+        .hero h1 { font-size: 4rem; margin-bottom: 20px; }
+        .btn-brand {
+            background-color: var(--brand-orange);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            font-weight: bold;
+            border-radius: 50px;
+            transition: 0.3s;
+        }
+        .btn-brand:hover {
+            background-color: #e0871a;
+            transform: scale(1.05);
+            color: white;
+        }
+
+        /* Product Cards */
+        .section-title {
+            color: var(--brand-green);
+            margin-bottom: 40px;
+            position: relative;
+            display: inline-block;
+        }
+        .section-title::after {
+            content: '';
+            width: 50%;
+            height: 3px;
+            background: var(--brand-orange);
+            position: absolute;
+            bottom: -10px;
+            left: 25%;
+        }
+
+        .product-card {
+            border: none;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: 0.3s;
+            background: white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        .card-category {
+            color: var(--brand-orange);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--brand-green);
+            color: white;
+            padding: 50px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" onclick="showPage('home')">
+                <img src="logo 2.png" alt="Logo" height="75" class="me-2">
+                <span style="color: var(--brand-green);">NACS NATURALIA</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+
+    <section class="py-5 bg-white" id="contact">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <h2 class="text-success">Get in Touch</h2>
+                    <p>Have questions about our production or wholesale orders? Our team is ready to help you bring natural goodness to your table.</p>
+                    <ul class="list-unstyled">
+                        <li><strong>Location:</strong> Douala, Cameroon</li><br>
+                        <li><strong>Email:</strong> nacsnaturalia@gmail.com</li><br>
+                        <li><strong>Contact:</strong> (+237) 655 23 44 55</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <form id="contactForm" class="p-4 border rounded shadow-sm">
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Email Address" required>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="4" placeholder="Your Message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-brand w-100">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container text-center">
+            <h3>NACS NATURALIA</h3>
+            <img src="logo 2.png" alt="Logo" height="75" class="me-2">
+            <p>© 2026 Natural Goodness, Everyday. All rights reserved.</p>
+            <div class="mt-3">
+                <small>Follow us: Instagram | Facebook | Twitter</small>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // Simple Interaction: Form Submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for reaching out to NACS NATURALIA! We will get back to you soon.');
+            this.reset();
+        });
+
+        // Dynamic Navbar Color Change on Scroll
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                nav.style.padding = '10px 0';
+                nav.style.backgroundColor = '#ffffff';
+            } else {
+                nav.style.padding = '20px 0';
+            }
+        });
+    </script>
+</body>
+</html>
